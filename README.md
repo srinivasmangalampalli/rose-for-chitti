@@ -100,14 +100,6 @@ A digital rose, built with code, carrying expressions of love across 117 languag
 
 **Made with love by Srinivas. ❤️**
 
-### Original project credit
-
-This project is adapted from the open-source Rose of 117 Languages project by Rohit / CodeSmash.
-
-Original project: https://github.com/rohitn22595/rose-of-117-languages
-
-Please retain the original license and copyright notices.
-
 ## 📄 License
 
 See [LICENSE](LICENSE) for the MIT License and original copyright notice.
